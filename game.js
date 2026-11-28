@@ -87,7 +87,7 @@ function combatMonsterArt(name){let art=monsterArt(name);if(name!=='Shadow Wolf'
 function monsterArt(name){const custom=assetRead(name);if(custom)return assetMarkup(custom);if(/goblin/i.test(name))return goblinArt(name);
 if(MonsterDictionary[name]){const king=name==='Slime King'&&typeof battle!=='undefined'&&battle?.promotion&&battle.promotionRoom===3;const key=king?'Corrupted Slime King':name;const m=MonsterDictionary[key];return `<img class="slime-sprite" style="width:${m.scale}%;height:100%;object-fit:contain;object-position:center bottom;filter:${m.filter}" src="${m.sprite}" onerror="this.onerror=null;this.src=MonsterDictionary[${JSON.stringify(key).replace(/"/g,'&quot;')}].fallback" alt="${key}">`;}
 
-if(wolfSprites[name])return `<img class="wolf-sprite" src="${wolfSprites[name]}" alt="${name}">`;
+const wolfSprite=wolfSprites[name]||(name==="Shadow Wolf"?wolfSprites["Black Wolf"]:null);if(wolfSprite)return `<img class="wolf-sprite" src="${wolfSprite}" alt="${name}">`;
 const colors={'Green Slime':['#7fd65a','#245e32'],'Blue Slime':['#70cfff','#214e9e'],'Slime King':['#b58ce8','#583a89'],'Acid Slime':['#d6ef53','#60751d'],'Wild Wolf':['#a17d58','#47382e'],'Dire Wolf':['#8d827b','#3c3437'],'Grey Wolf':['#a7b1bb','#49545f'],'Shadow Wolf':['#596170','#20232c'],'Fenrir':['#d8e5ef','#687b99']};
 if(!colors[name])return '';
 const [light,dark]=colors[name],slime=name.includes('Slime'),boss=name==='Fenrir',giant=name==='Slime King';
