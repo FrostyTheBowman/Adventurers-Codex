@@ -222,3 +222,6 @@
 .dodge-float{position:absolute;top:12%;left:50%;transform:translateX(-50%);z-index:20;color:#ffe044;font:bold 18px Arial,sans-serif;white-space:nowrap;text-shadow:0 2px 2px #17130a,0 0 7px #8c6100;pointer-events:none;animation:dodgeFloat 1.45s ease-out both}.player-dodge-float{top:0}@keyframes dodgeFloat{0%{opacity:1;transform:translate(-50%,0)}65%{opacity:1}100%{opacity:0;transform:translate(-50%,-22px)}}
 
 #handbook::backdrop{background:#080d12cc}#handbook details{border-top:1px solid #665a43;padding:12px 0}#handbook summary{color:#e2c48b;font-weight:bold;cursor:pointer}#handbook p{line-height:1.55;color:#e5ded0;margin:10px 0}#characterReturn[hidden]{display:none!important}
+
+/* Quest cards inside dark character panels must not inherit parchment backgrounds. */
+.codex-status .quest{background:#141b20;color:#f0e9da;border:1px solid #786849;border-left:4px solid #a98b50;border-radius:6px;padding:12px}.codex-status .quest b,.codex-status .quest h3{color:#e2c48b}.codex-status .quest p,.codex-status .quest .muted{color:#d5d0c5}.codex-status .quest.done{border-left-color:#729653}
