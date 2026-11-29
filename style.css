@@ -225,3 +225,5 @@
 
 /* Quest cards inside dark character panels must not inherit parchment backgrounds. */
 .codex-status .quest{background:#141b20;color:#f0e9da;border:1px solid #786849;border-left:4px solid #a98b50;border-radius:6px;padding:12px}.codex-status .quest b,.codex-status .quest h3{color:#e2c48b}.codex-status .quest p,.codex-status .quest .muted{color:#d5d0c5}.codex-status .quest.done{border-left-color:#729653}
+
+.codex-combat .battle-roster.king-formation{display:block;position:relative}.codex-combat .king-formation .battle-unit{position:absolute;overflow:visible;width:30%;height:43%;top:auto;bottom:2%;left:auto;right:auto;z-index:2}.codex-combat .king-formation .battle-unit[style="--slot:1"]{left:0}.codex-combat .king-formation .battle-unit[style="--slot:2"]{right:0}.codex-combat .king-formation .battle-unit[style="--slot:4"]{left:0;top:0;bottom:auto}.codex-combat .king-formation .battle-unit[style="--slot:5"]{right:0;top:0;bottom:auto}.codex-combat .king-formation .battle-unit.king-throne{left:30%;right:auto;top:8%;bottom:auto;width:40%;height:68%;z-index:1}.codex-combat .king-throne .monster-art svg{width:100%!important;height:100%!important}
