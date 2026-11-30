@@ -253,3 +253,5 @@
 
 /* Maul V3: saturated angular rage eyes and foreleg energy */
 .maul-charge .maul-eyes{fill:#ff2424;filter:drop-shadow(0 0 2px #ff0000) drop-shadow(0 0 5px #ff2424);animation:maulRagePulse .85s ease-in-out infinite alternate}.maul-charge .maul-paw{fill:#ff2929;fill-opacity:1;filter:drop-shadow(0 0 4px #ff1515) drop-shadow(0 0 7px #ff2929);animation:maulRagePulse .85s ease-in-out infinite alternate}@keyframes maulRagePulse{from{opacity:.82}to{opacity:1}}@media(prefers-reduced-motion:reduce){.maul-charge .maul-eyes,.maul-charge .maul-paw{animation:none}}
+
+.maul-charge .maul-eyes{fill:#ff2020;filter:drop-shadow(0 0 3px #ff0000) drop-shadow(0 0 6px #ff2020);animation:maulCrimsonPulse .85s ease-in-out infinite alternate}.maul-charge .maul-paw{animation:maulCrimsonPulse .85s ease-in-out infinite alternate}@keyframes maulCrimsonPulse{from{opacity:.85}to{opacity:1}}@media(prefers-reduced-motion:reduce){.maul-charge .maul-eyes,.maul-charge .maul-paw{animation:none}}
