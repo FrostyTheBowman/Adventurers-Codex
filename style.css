@@ -290,3 +290,6 @@
 
 /* Dedicated combat viewport; no update footer during encounters. */
 body.combat-screen .app footer,body.combat-screen .app nav{display:none!important}body.combat-screen #view{overflow-anchor:none;padding-bottom:4px!important}body.combat-screen .codex-combat{margin-bottom:0!important}body.combat-screen .codex-combat .battle-scene{height:clamp(125px,25svh,230px)!important}body.combat-screen #repCount{font-size:16px!important}body.combat-screen #repEntry{scroll-margin-bottom:8px}body.combat-screen{overscroll-behavior-y:none}
+
+/* Keyboard-free exercise rep selector */
+#repEntry .rep-selector{display:grid;grid-template-columns:48px 1fr 48px;align-items:center;gap:8px;margin:6px 0}#repEntry .rep-selector button{font-size:25px;min-height:44px;padding:4px}#repDisplay{text-align:center;font:bold 25px Georgia,serif;color:#ead8b1;font-variant-numeric:tabular-nums}#repEntry .rep-quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(36px,1fr));gap:4px;margin:6px 0}#repEntry .rep-quick button{min-height:38px;padding:4px;font-size:14px}#repEntry>button{width:100%;margin-top:5px}#repEntry>label{display:block;text-align:center}
