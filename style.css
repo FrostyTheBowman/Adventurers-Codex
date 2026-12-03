@@ -312,3 +312,10 @@ body.combat-screen .app{height:100dvh;min-height:0;display:flex;flex-direction:c
 .codex-combat .center-boss-formation:has([data-formation-pos="left-1"]) .battle-unit[data-formation-pos="left"],.codex-combat .center-boss-formation:has([data-formation-pos="right-1"]) .battle-unit[data-formation-pos="right"]{bottom:1%;height:46%}
 .codex-combat .center-boss-formation .battle-unit[data-formation-pos="left-1"],.codex-combat .center-boss-formation .battle-unit[data-formation-pos="right-1"]{top:1%;bottom:auto;height:46%;z-index:2}
 .codex-combat .center-boss-formation .battle-unit[data-formation-pos="left-1"]{left:0;right:auto}.codex-combat .center-boss-formation .battle-unit[data-formation-pos="right-1"]{right:0;left:auto}
+
+/* Build 255: boss hierarchy and compact weapon picker */
+.codex-combat .center-boss-formation .battle-unit[data-formation-pos="center"]{top:15%;height:83%}
+.codex-combat .center-boss-formation .battle-unit[data-formation-pos="left-1"],.codex-combat .center-boss-formation .battle-unit[data-formation-pos="right-1"]{top:15%;height:39%}
+.codex-combat .center-boss-formation .battle-unit>.monster-art{display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.codex-combat .center-boss-formation .battle-unit>.monster-art>svg{width:100%!important;height:100%!important;max-height:100%;max-width:100%}
+.codex-combat .combat-weapon{margin:2px 0;padding:5px 8px;flex-shrink:0}.codex-combat .combat-weapon label{display:flex;align-items:center;gap:8px;font-size:14px}.codex-combat .combat-weapon select{flex:1;min-width:0;width:100%;color:#f3e6c9;background:#222a25;border:1px solid #a98b50;border-radius:4px;padding:6px;font:inherit;color-scheme:dark}.codex-combat .combat-weapon small:empty{display:none}
