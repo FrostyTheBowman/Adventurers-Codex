@@ -383,3 +383,28 @@ body.combat-screen .app{height:100dvh;min-height:0;display:flex;flex-direction:c
 #codexTitle.summoning .library-dust circle,#codexTitle.opening .library-dust circle{animation-play-state:running}
 @keyframes libraryDustVisible{0%,100%{opacity:.08;transform:translate(-5px,14px)}40%{opacity:.85}75%{opacity:.45;transform:translate(17px,-30px)}}
 @media(prefers-reduced-motion:reduce){#codexTitle .library-dust circle{animation:none;opacity:.3}}
+
+/* Build 324: gilded character hub */
+.character-hub-screen .compact-hub{gap:8px!important;background:radial-gradient(ellipse at top,#293b31,#111a18 80%)}
+.character-hub-screen .compact-hub .rustic-sheet,.character-hub-screen .rustic-tiles button,.character-hub-screen .rustic-destinations button,.character-hub-screen .rustic-guild{border:2px solid #b78b45!important;border-radius:6px;box-shadow:inset 0 0 0 1px #f0cd8244,0 3px 8px #0008}
+.character-hub-screen .compact-hub .rustic-sheet{background:radial-gradient(ellipse at top,#293b31,#17211d);padding:8px!important}
+.character-hub-screen .rustic-sheet .codex-hero{grid-template-columns:minmax(0,42fr) minmax(0,58fr);align-items:stretch}
+.character-hub-screen .rustic-portrait{border:1px solid #c49a56;border-radius:5px;padding:4px;background:linear-gradient(#503421,#211a15);gap:4px;min-width:0;align-content:start}
+.character-hub-screen .rustic-sheet .status-portrait{max-height:none;aspect-ratio:4/5;border-color:#c49a56}
+.portrait-name{font:bold clamp(12px,3.6vw,18px) Georgia;color:#f5dca4;text-align:center;background:linear-gradient(#67452a,#392619);border:1px solid #b78b45;padding:5px 2px;overflow-wrap:anywhere}
+.portrait-health{padding:2px 3px;color:#f3dfb7;font-size:12px}.portrait-health .between{gap:2px;margin-bottom:3px}
+.character-hub-screen .rustic-portrait .btn{color:#f4dca8;border-color:#b78b45;background:linear-gradient(#503421,#30231a)}
+.character-hub-screen .rustic-sheet .codex-track{height:8px;border:1px solid #a88958;border-radius:3px;overflow:hidden}
+.character-hub-screen .rustic-sheet .codex-identity{align-content:center;gap:8px}
+.character-hub-screen .rustic-name h2{font-size:clamp(15px,4vw,23px);color:#f4dca8}
+.character-hub-screen .rustic-attributes{background:radial-gradient(ellipse,#f2dfb5,#c9a674);border:3px double #94652e;border-radius:5px;padding:8px!important}
+.character-hub-screen .rustic-attr-grid .attribute-plaque{filter:drop-shadow(0 1px 1px #65431d66)}
+.character-hub-screen .rustic-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
+.character-hub-screen .rustic-tiles button,.character-hub-screen .rustic-destinations button{background:linear-gradient(145deg,#30443a,#17251f);color:#f3d9a2}
+.character-hub-screen .rustic-tiles button{min-height:54px;padding:6px 2px!important}
+.character-hub-screen .rustic-guild{min-height:clamp(82px,13dvh,130px)!important;color:#ffe5a7!important}
+.character-hub-screen .rustic-guild>span{background:#632c22dd;border:1px solid #c99b50;padding:5px 8px;border-radius:3px}
+.character-hub-screen .rustic-destinations button .destination-art,.character-hub-screen .rustic-destinations button svg{width:100%;height:clamp(65px,12dvh,120px)!important;object-fit:cover}
+.character-hub-screen .rustic-destinations strong{font-size:clamp(13px,3.7vw,19px);padding:2px}
+#hubReturn #updateGame{display:none}.character-hub-screen #hubReturn #updateGame{display:inline-flex;align-items:center;min-height:36px;font-size:12px}
+.character-hub-screen .app footer{font-size:9px;padding:3px 6px;line-height:1.2}
