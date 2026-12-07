@@ -377,3 +377,9 @@ body.combat-screen .app{height:100dvh;min-height:0;display:flex;flex-direction:c
 #codexTitle.opening .title-pages{box-shadow:8px 12px 24px #0009,0 0 18px #ffd58b99;animation:codexPageAura 3.2s ease-in-out infinite}
 @keyframes codexPageAura{0%,100%{box-shadow:8px 12px 24px #0009,0 0 12px #ffd58b66}50%{box-shadow:8px 12px 24px #0009,0 0 26px #ffd58bcc}}
 @media(prefers-reduced-motion:reduce){#codexTitle.summoning .title-book,#codexTitle.opening .title-book,#codexTitle.opening .title-pages{animation:none;filter:drop-shadow(0 0 12px #e9b75c88)}}
+
+/* Build 323: keep illuminated library dust drifting throughout the intro. */
+#codexTitle .library-dust circle{animation:libraryDustVisible 8s ease-in-out infinite;animation-play-state:running;r:2.3px;filter:drop-shadow(0 0 2px #ffd58a)}
+#codexTitle.summoning .library-dust circle,#codexTitle.opening .library-dust circle{animation-play-state:running}
+@keyframes libraryDustVisible{0%,100%{opacity:.08;transform:translate(-5px,14px)}40%{opacity:.85}75%{opacity:.45;transform:translate(17px,-30px)}}
+@media(prefers-reduced-motion:reduce){#codexTitle .library-dust circle{animation:none;opacity:.3}}
