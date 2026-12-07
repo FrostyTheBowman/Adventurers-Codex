@@ -347,3 +347,6 @@ body.combat-screen .app{height:100dvh;min-height:0;display:flex;flex-direction:c
 
 /* Gentle steam from the library coffee. */
 .coffee-steam path{opacity:0;animation:coffeeSteam 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center bottom}.coffee-steam path:nth-child(2){animation-delay:-1.2s}.coffee-steam path:nth-child(3){animation-delay:-2.4s}@keyframes coffeeSteam{0%{opacity:0;transform:translateY(3px) scale(.85)}30%{opacity:.45}100%{opacity:0;transform:translateY(-17px) scale(1.15)}}@media(prefers-reduced-motion:reduce){.coffee-steam path{animation:none;opacity:.25}}
+
+/* Library atmospheric polish */
+.library-dust circle{opacity:0;animation:libraryDust 8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes libraryDust{0%,100%{opacity:0;transform:translate(0,12px)}45%{opacity:.48}80%{opacity:.12;transform:translate(14px,-24px)}}#codexTitle.summoning .library-dust circle,#codexTitle.opening .library-dust circle,#codexTitle.summoning .coffee-steam path,#codexTitle.opening .coffee-steam path{animation-play-state:paused}#codexTitle .shelf-codex:before{box-shadow:0 0 12px #d9a84e66,inset 0 0 8px #e9c77a44}@media(prefers-reduced-motion:reduce){.library-dust circle{animation:none;opacity:.15}}
