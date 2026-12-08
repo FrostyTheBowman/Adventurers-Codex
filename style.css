@@ -408,3 +408,26 @@ body.combat-screen .app{height:100dvh;min-height:0;display:flex;flex-direction:c
 .character-hub-screen .rustic-destinations strong{font-size:clamp(13px,3.7vw,19px);padding:2px}
 #hubReturn #updateGame{display:none}.character-hub-screen #hubReturn #updateGame{display:inline-flex;align-items:center;min-height:36px;font-size:12px}
 .character-hub-screen .app footer{font-size:9px;padding:3px 6px;line-height:1.2}
+
+/* Build 325: compact viewport-aware character hub; accessible overflow fallback. */
+body.character-hub-screen .app{min-height:0;height:100dvh;display:flex;flex-direction:column}
+body.character-hub-screen #hubReturn{position:relative!important;flex:none;padding:4px 8px!important}
+body.character-hub-screen #hubReturn .btn{min-height:32px;padding:5px 10px}
+body.character-hub-screen #view{flex:1;min-height:0;overflow:auto;padding:3px!important}
+body.character-hub-screen .compact-hub{gap:5px!important;padding:3px!important;min-height:0}
+body.character-hub-screen .compact-hub .rustic-sheet{padding:5px!important;margin:0}
+body.character-hub-screen .rustic-heading{margin:0 0 3px!important}
+body.character-hub-screen .rustic-heading h2{font-size:18px;margin:0}
+body.character-hub-screen .rustic-sheet .status-portrait{height:clamp(78px,18dvh,155px);max-height:155px;aspect-ratio:auto}
+body.character-hub-screen .rustic-portrait{gap:3px;padding:3px}
+body.character-hub-screen .portrait-name{padding:3px 1px;font-size:clamp(11px,3.4vw,16px)}
+body.character-hub-screen .rustic-portrait .btn{min-height:28px;padding:3px}
+body.character-hub-screen .rustic-sheet .codex-identity{gap:4px}
+body.character-hub-screen .potion-slot{margin:2px 0;padding:4px;gap:4px}
+body.character-hub-screen .rustic-attributes{padding:4px!important}
+body.character-hub-screen .rustic-attr-grid button{gap:0}
+body.character-hub-screen .rustic-tiles button{min-height:42px;padding:3px 2px!important}
+body.character-hub-screen .rustic-guild{min-height:clamp(48px,9dvh,85px)!important}
+body.character-hub-screen .rustic-destinations button .destination-art,body.character-hub-screen .rustic-destinations button svg{height:clamp(38px,8dvh,78px)!important}
+body.character-hub-screen .app footer{flex:none;font-size:8px;padding:2px;line-height:1.1}
+@media(max-height:740px){body.character-hub-screen .rustic-sheet .status-portrait{height:clamp(65px,15dvh,110px)}body.character-hub-screen .rustic-attr-grid .attribute-plaque{width:25px;height:25px}body.character-hub-screen .rustic-attr-grid b{font-size:18px}body.character-hub-screen .rustic-destinations strong{font-size:13px}}
